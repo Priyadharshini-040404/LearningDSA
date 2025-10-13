@@ -2,7 +2,6 @@
 
 namespace MVCExample.View
 {
-    // 👁️ VIEW: Display Layer
     public class MathView
     {
         public void ShowMenu()

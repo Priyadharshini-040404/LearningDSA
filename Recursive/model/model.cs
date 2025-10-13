@@ -2,7 +2,6 @@
 
 namespace MVCExample.Model
 {
-    // 🧠 MODEL: Logic Layer
     public class MathModel
     {
         // Factorial Logic

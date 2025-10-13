@@ -11,7 +11,6 @@ namespace MVCExample
             MathModel model = new MathModel();
             MathView view = new MathView();
             MathController controller = new MathController(model, view);
-
             controller.Run();
         }
     }

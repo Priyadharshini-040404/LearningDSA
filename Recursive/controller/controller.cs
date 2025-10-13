@@ -4,7 +4,6 @@ using MVCExample.View;
 
 namespace MVCExample.Controller
 {
-    // 🎮 CONTROLLER: Bridge between Model and View
     public class MathController
     {
         private MathModel _model;
